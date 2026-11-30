@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} · Coinbase Account Agent</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f3f6f7; color: #152c39; font: 1.08rem/1.5 system-ui, sans-serif }
+    header { background: #102e3d; color: white; padding: 1.1rem max(6vw, 1rem); font-weight: 650 }
+    main { max-width: 33rem; margin: clamp(2rem, 10vh, 7rem) auto; padding: 0 1rem }
+    section { border: 1px solid #c1d0d5; border-radius: 1rem; background: white; padding: clamp(1.3rem, 5vw, 2.4rem) }
+    h1 { font-size: clamp(1.7rem, 4vw, 2.2rem); line-height: 1.15; margin: 0 0 .8rem }
+    p { margin: 0 0 1.4rem }
+    p:empty { display: none }
+    .result { border-left: .25rem solid #007466; padding-left: .85rem; font-weight: 600 }
+    label { display: block; font-weight: 650 }
+    input, button { width: 100%; min-height: 3.2rem; border-radius: .45rem; font: inherit }
+    input { border: 1px solid #69818b; padding: .6rem .8rem; margin: .4rem 0 1rem }
+    button { border: 0; background: #075967; color: white; font-weight: 650 }
+    :focus-visible { outline: 3px solid #2564b5; outline-offset: 3px }
+  </style>
+</head>
+<body>
+  <header>Coinbase Account Agent</header>
+  <main><section>
+    <h1>{{title}}</h1>
+    <p class="result" role="status">{{message}}</p>
+    <p>Use the session code from your Codespace to verify View-only access and read one account record.</p>
+    <form method="post" action="/check">
+      <label for="code">Session code</label>
+      <input id="code" name="code" type="text" inputmode="numeric" pattern="[0-9]{12}" maxlength="12" autocomplete="off" required>
+      <button type="submit">Check connection</button>
+    </form>
+  </section></main>
+</body>
+</html>
