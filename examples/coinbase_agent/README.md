@@ -4,6 +4,9 @@ An interactive terminal agent for your Coinbase Advanced Trade account, using th
 OpenAI Agents SDK. It exposes all **105 high-level RESTClient methods** in this
 fork: 63 reads/previews and 42 operations requiring per-call human approval.
 
+**iPad:** Open the [Safari and private Codespaces setup](IPAD.md) for a View-only
+connection check using the Coinbase SDK.
+
 **Windows PC:** Follow the [Windows setup guide](WINDOWS.md). The repository's
 **Start Coinbase Agent.cmd** launcher installs the dependencies and opens a
 menu for local key setup, connection checks, read-only chat, and the full agent.

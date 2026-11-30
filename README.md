@@ -2,6 +2,7 @@
 
 **Coinbase account agent:** See the [interactive agent setup](examples/coinbase_agent/README.md)
 to use this fork's 105 high-level REST tools with approval before account changes.
+For an iPad, use the [private Codespaces connection check](examples/coinbase_agent/IPAD.md).
 For a Windows PC, use the [Windows setup guide](examples/coinbase_agent/WINDOWS.md)
 and the **Start Coinbase Agent.cmd** launcher in this folder.
 
